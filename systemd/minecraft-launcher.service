@@ -1,0 +1,11 @@
+[Unit]
+Description=Minecraft Launcher
+Wants=minecraft-discord-presence.service
+
+[Service]
+Type=exec
+# ランチャーを閉じても、そこから起動したゲームが終わるまで動作中とみなす
+ExitType=cgroup
+ExecStart=%h/.local/opt/minecraft-launcher/minecraft-launcher
+# ゲームがメモリ不足で落ちても、ランチャーは巻き込まない
+OOMPolicy=continue

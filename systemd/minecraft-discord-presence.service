@@ -1,0 +1,9 @@
+[Unit]
+Description=Show Minecraft as the official game in Discord
+# minecraft-launcher.service から起動され、それが終わると止まる
+StopWhenUnneeded=yes
+
+[Service]
+ExecStart=%h/.local/bin/minecraft-discord-presence
+Restart=on-failure
+RestartSec=10

@@ -1,0 +1,10 @@
+[package]
+name = "minecraft-discord-presence"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Show Minecraft Java Edition on Linux as the official game in Discord"
+
+[profile.release]
+strip = true
+lto = true
