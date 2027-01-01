@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
 description = "Show Minecraft Java Edition on Linux as the official game in Discord"
+license = "MIT"
 
 [profile.release]
 strip = true

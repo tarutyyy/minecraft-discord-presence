@@ -65,3 +65,7 @@ cargo test
 ```
 
 このプログラムは非公式のもので、Discord、Mojang、Microsoft とは関係ありません。
+
+## ライセンス
+
+[MIT](LICENSE)
